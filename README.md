@@ -26,7 +26,7 @@
 
 ## 🚀 About Me
 
-- 🔬 **AI & RAG Specialization:** Architecting grounded Retrieval-Augmented Generation (RAG) engines with multi-tier fallback hierarchies (Local Ollama → Groq LPU → Heuristic failsafes), vector databases (`ChromaDB`), and document citation pipelines.
+- 🔬 **AI & RAG Specialization:** Architecting grounded Retrieval-Augmented Generation (RAG) engines with multi-tier fallback hierarchies (Local Ollama → Groq LPU → Heuristic failsafes), lightweight vector search (`TF-IDF`), and document citation pipelines.
 - 🌊 **Scientific Data & Geospatial 3D:** Transforming massive spatial datasets (NetCDF, xarray, 10,800+ ARGO oceanic profiles) into interactive 3D WebGL globes and live telemetry dashboards.
 - 🗣️ **Conversational & Vernacular AI:** Crafting voice-first agents and regional dialect mentors (Mewari, Hindi, Gujarati) powered by Web Speech APIs and custom prompt architectures.
 - 🎓 **Academic Background:** Mohan Lal Sukhadia University (MLSU), Udaipur, Rajasthan.
@@ -55,7 +55,7 @@
         <a href="https://study-assistant-sooty.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
         <a href="https://github.com/divyarajsingh2021-pixel/study-assistant"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
       </p>
-      <sub><code>FastAPI</code> · <code>React 18</code> · <code>ChromaDB</code> · <code>Ollama</code> · <code>Groq API</code> · <code>Docker Compose</code> · <code>GitHub Actions CI</code></sub>
+      <sub><code>FastAPI</code> · <code>React 18</code> · <code>TF-IDF Vector Store</code> · <code>Ollama</code> · <code>Groq API</code> · <code>Docker Compose</code> · <code>GitHub Actions CI</code></sub>
     </td>
   </tr>
   <tr>
